@@ -1,6 +1,6 @@
 # Free Career Guides | Data with Deepankar
 
-Free, practical career guides for students, freshers and working professionals who want a well-paid, remote-friendly career. Download any PDF below, no sign-up needed.
+Free, practical career guides and interview cheat sheets for students, freshers and working professionals who want a well-paid, remote-friendly career. Download any PDF below, no sign-up needed.
 
 [![Book a 1:1 session with Deepankar Sir on WhatsApp](assets/whatsapp-banner.png)](https://wa.me/919079622142)
 
@@ -8,7 +8,23 @@ Free, practical career guides for students, freshers and working professionals w
 
 | Guide | What's inside | Download |
 |---|---|---|
+| **PySpark Interview Cheat Sheet** | The 10 PySpark questions asked in every data engineering interview, one page each: simple diagram, key points, code and how to answer | [Download PDF](pyspark-interview-cheat-sheet/PySpark-Interview-Cheat-Sheet-Data-with-Deepankar.pdf) |
 | **12 High-Paying Skills You Can Do Remotely** | 12 skills with pay ranges, tools, proof projects and a step-by-step roadmap for each, a 120-day plan, job-hunt steps, salary tips and a commitment sheet | [Download PDF](12-high-paying-remote-skills/12-High-Paying-Remote-Skills-Data-with-Deepankar.pdf) |
+
+---
+
+## PySpark Interview Cheat Sheet
+
+![Cheat sheet preview](pyspark-interview-cheat-sheet/assets/preview.png)
+
+**Questions covered:** Lazy Evaluation · Partitions · Broadcast Join · Narrow vs Wide · Cache vs Persist · Coalesce vs Repartition · Adaptive Query Execution · Catalyst Optimizer · Data Skew · Shuffle
+
+**How to use it**
+1. Read one page a day.
+2. Draw the diagram from memory.
+3. Say the interview answer out loud in your own words.
+
+**[Download the PDF](pyspark-interview-cheat-sheet/PySpark-Interview-Cheat-Sheet-Data-with-Deepankar.pdf)**
 
 ---
 
