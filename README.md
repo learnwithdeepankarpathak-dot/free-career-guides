@@ -8,8 +8,25 @@ Free, practical career guides and interview cheat sheets for students, freshers 
 
 | Guide | What's inside | Download |
 |---|---|---|
+| **8 Remote Job Platforms, Easy Guide** | The 8 remote job portals ranked, which one suits you, how to apply on each, tips, scam safety and a weekly routine | [Download PDF](8-remote-job-platforms/8-Remote-Job-Platforms-Data-with-Deepankar.pdf) |
 | **PySpark Interview Cheat Sheet** | The 10 PySpark questions asked in every data engineering interview, one page each: simple diagram, key points, code and how to answer | [Download PDF](pyspark-interview-cheat-sheet/PySpark-Interview-Cheat-Sheet-Data-with-Deepankar.pdf) |
 | **12 High-Paying Skills You Can Do Remotely** | 12 skills with pay ranges, tools, proof projects and a step-by-step roadmap for each, a 120-day plan, job-hunt steps, salary tips and a commitment sheet | [Download PDF](12-high-paying-remote-skills/12-High-Paying-Remote-Skills-Data-with-Deepankar.pdf) |
+
+---
+
+## 8 Remote Job Platforms, Easy Guide
+
+![Guide preview](8-remote-job-platforms/assets/preview.png)
+
+**Platforms covered:** We Work Remotely · Wellfound · NoDesk · Himalayas · FlexJobs · Surely Remote · GoRemote · Crossover
+
+**How to use it**
+1. Answer the 4 questions on page 3 to find the platforms that suit you.
+2. Start with 3 platforms, not all 8, and follow the "How to apply" steps for each.
+3. Use the weekly routine and track every application in one sheet.
+4. Never pay an employer to apply. Read the scam safety tips before you start.
+
+**[Download the PDF](8-remote-job-platforms/8-Remote-Job-Platforms-Data-with-Deepankar.pdf)**
 
 ---
 
