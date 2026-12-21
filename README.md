@@ -8,9 +8,26 @@ Free, practical career guides and interview cheat sheets for students, freshers 
 
 | Guide | What's inside | Download |
 |---|---|---|
+| **UK Government FREE Courses, How to Apply** | Free Courses for Jobs and Skills Bootcamps explained: what you can study, who is eligible, step-by-step how to apply, and a checklist before you apply | [Download PDF](uk-free-government-courses/UK-Free-Government-Courses-Data-with-Deepankar.pdf) |
 | **8 Remote Job Platforms, Easy Guide** | The 8 remote job portals ranked, which one suits you, how to apply on each, tips, scam safety and a weekly routine | [Download PDF](8-remote-job-platforms/8-Remote-Job-Platforms-Data-with-Deepankar.pdf) |
 | **PySpark Interview Cheat Sheet** | The 10 PySpark questions asked in every data engineering interview, one page each: simple diagram, key points, code and how to answer | [Download PDF](pyspark-interview-cheat-sheet/PySpark-Interview-Cheat-Sheet-Data-with-Deepankar.pdf) |
 | **12 High-Paying Skills You Can Do Remotely** | 12 skills with pay ranges, tools, proof projects and a step-by-step roadmap for each, a 120-day plan, job-hunt steps, salary tips and a commitment sheet | [Download PDF](12-high-paying-remote-skills/12-High-Paying-Remote-Skills-Data-with-Deepankar.pdf) |
+
+---
+
+## UK Government FREE Courses, How to Apply
+
+![Guide preview](uk-free-government-courses/assets/preview.png)
+
+**Schemes covered:** Free Courses for Jobs (GOV.UK) · Skills Bootcamps (Department for Education)
+
+**How to use it**
+1. Check the eligibility checklist on page 4 first.
+2. Pick the scheme that fits you and follow its 3 "How to apply" steps.
+3. Use the official links in the PDF to find a free course near you.
+4. Both schemes are for England, and residency rules apply. Confirm with the provider before you apply.
+
+**[Download the PDF](uk-free-government-courses/UK-Free-Government-Courses-Data-with-Deepankar.pdf)**
 
 ---
 
