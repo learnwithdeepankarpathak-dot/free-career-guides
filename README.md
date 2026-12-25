@@ -8,10 +8,27 @@ Free, practical career guides and interview cheat sheets for students, freshers 
 
 | Guide | What's inside | Download |
 |---|---|---|
+| **5 Mock Interviews, Data Analyst (SQL + Power BI)** | 5 full mock interviews for different profiles (fresher, 1–2 years, career switcher, Power BI-focused, 2–4 years), each across the 3 rounds: technical, client and scenario based, and HR. Model answers, SQL Server and DAX code, tips and an interview-day checklist | [Download PDF](data-analyst-5-mock-interviews/5-Mock-Interviews-Data-Analyst-Data-with-Deepankar.pdf) |
 | **UK Government FREE Courses, How to Apply** | Free Courses for Jobs and Skills Bootcamps explained: what you can study, who is eligible, step-by-step how to apply, and a checklist before you apply | [Download PDF](uk-free-government-courses/UK-Free-Government-Courses-Data-with-Deepankar.pdf) |
 | **8 Remote Job Platforms, Easy Guide** | The 8 remote job portals ranked, which one suits you, how to apply on each, tips, scam safety and a weekly routine | [Download PDF](8-remote-job-platforms/8-Remote-Job-Platforms-Data-with-Deepankar.pdf) |
 | **PySpark Interview Cheat Sheet** | The 10 PySpark questions asked in every data engineering interview, one page each: simple diagram, key points, code and how to answer | [Download PDF](pyspark-interview-cheat-sheet/PySpark-Interview-Cheat-Sheet-Data-with-Deepankar.pdf) |
 | **12 High-Paying Skills You Can Do Remotely** | 12 skills with pay ranges, tools, proof projects and a step-by-step roadmap for each, a 120-day plan, job-hunt steps, salary tips and a commitment sheet | [Download PDF](12-high-paying-remote-skills/12-High-Paying-Remote-Skills-Data-with-Deepankar.pdf) |
+
+---
+
+## 5 Mock Interviews, Data Analyst (SQL + Power BI)
+
+![Guide preview](data-analyst-5-mock-interviews/assets/preview.png)
+
+**Profiles covered:** Fresher (Retail) · 1–2 years (Banking) · Career switcher (Logistics) · Power BI-focused (SaaS) · 2–4 years (Fintech)
+
+**How to use it**
+1. Start with the mock interview closest to your profile, then do the rest.
+2. Answer each question out loud before you read the model answer.
+3. Write every SQL query yourself in SSMS on sample data.
+4. Replace the example stories in Round 1 and Round 3 with your own.
+
+**[Download the PDF](data-analyst-5-mock-interviews/5-Mock-Interviews-Data-Analyst-Data-with-Deepankar.pdf)**
 
 ---
 
